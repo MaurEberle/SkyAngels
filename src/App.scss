@@ -1,0 +1,14 @@
+.sky-app {
+  min-height: 100%;
+  background: #07090d;
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.55s ease,
+    transform 0.55s ease;
+}
+
+.sky-app.is-ready {
+  opacity: 1;
+  transform: none;
+}

@@ -1,0 +1,21 @@
+.date-range-field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.date-range-field__trigger {
+  justify-content: flex-start;
+  width: 100%;
+  font-weight: 400;
+}
+
+.date-range-field__trigger span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.date-range-field__calendar {
+  width: min(calc(100vw - 2rem), 20.5rem);
+  padding: 0;
+}

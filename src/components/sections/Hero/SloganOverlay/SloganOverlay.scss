@@ -1,0 +1,51 @@
+.slogan-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  padding: calc(var(--header-h) + 0.5rem) 1.25rem 5.5rem;
+  background:
+    linear-gradient(180deg, rgba(7, 9, 13, 0.28) 0%, rgba(7, 9, 13, 0.42) 45%, rgba(7, 9, 13, 0.72) 100%);
+  pointer-events: none;
+}
+
+.slogan-overlay__text {
+  grid-area: 1 / 1;
+  max-width: 18ch;
+  margin: 0;
+  color: #ffffff;
+  font-family: 'Rubik', sans-serif;
+  font-size: clamp(1.7rem, 7.2vw, 4.6rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-align: center;
+  text-wrap: balance;
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.7s ease-in-out,
+    transform 0.7s ease-in-out;
+}
+
+.slogan-overlay__text.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (min-width: 768px) {
+  .slogan-overlay {
+    padding: var(--header-h) 1.25rem 2rem;
+  }
+
+  .slogan-overlay__text {
+    max-width: 16ch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slogan-overlay__text {
+    transition-duration: 0.25s;
+  }
+}

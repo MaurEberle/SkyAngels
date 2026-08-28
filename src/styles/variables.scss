@@ -1,0 +1,19 @@
+:root {
+  --sky-ink: #07090d;
+  --sky-ink-soft: #12151c;
+  --sky-dusk: #1c2230;
+  --sky-mist: #e8edf3;
+  --sky-paper: #f6f3ee;
+  --sky-gold: #c9a46a;
+  --sky-gold-soft: rgba(201, 164, 106, 0.22);
+  --sky-white: #f8f6f2;
+  --header-h: 4.5rem;
+  --section-pad-y: 4.5rem;
+  --content-max: 72rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --section-pad-y: 6.5rem;
+  }
+}

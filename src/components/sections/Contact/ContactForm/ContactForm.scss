@@ -1,0 +1,35 @@
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-form__grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-form__field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.contact-form__submit {
+  margin-top: 0.4rem;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .contact-form__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-form__span {
+    grid-column: 1 / -1;
+  }
+
+  .contact-form__submit {
+    width: auto;
+    justify-self: start;
+    min-width: 12rem;
+  }
+}

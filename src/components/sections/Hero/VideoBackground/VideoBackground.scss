@@ -1,0 +1,62 @@
+.video-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #07090d;
+}
+
+.video-background__inner {
+  width: 100%;
+  height: 100%;
+  transform: scale(1.28);
+  transform-origin: center center;
+}
+
+.video-background__inner > * {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.video-background__player {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  opacity: 0;
+  z-index: 0;
+  transition: opacity 0.9s ease;
+  pointer-events: none;
+}
+
+.video-background__player.is-active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.video-background__player video,
+.video-background video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (min-width: 768px) {
+  .video-background__inner {
+    transform: scale(1.05);
+  }
+}
+
+@media (min-width: 1200px) {
+  .video-background__inner {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-background__player {
+    transition-duration: 0.2s;
+  }
+}

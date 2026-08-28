@@ -1,0 +1,117 @@
+.loading-spinner {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 30%, #161b24 0%, #07090d 62%);
+  color: #f4f0ea;
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 0.55s ease,
+    visibility 0.55s ease;
+}
+
+.loading-spinner.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loading-spinner__stage {
+  display: grid;
+  justify-items: center;
+  gap: 1.35rem;
+  text-align: center;
+}
+
+.loading-spinner__orbit {
+  position: relative;
+  width: min(42vw, 9.5rem);
+  height: min(42vw, 9.5rem);
+}
+
+.loading-spinner__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.loading-spinner__ring::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid transparent;
+}
+
+.loading-spinner__ring--outer {
+  animation: spin 3.6s linear infinite;
+}
+
+.loading-spinner__ring--outer::after {
+  inset: -2px;
+  border-top-color: #f7f3ec;
+  border-right-color: #c9a46a;
+}
+
+.loading-spinner__ring--mid {
+  inset: 14%;
+  animation: spin-reverse 2.4s linear infinite;
+}
+
+.loading-spinner__ring--mid::after {
+  inset: -2px;
+  border-bottom-color: #ffffff;
+  border-left-color: rgba(201, 164, 106, 0.9);
+}
+
+.loading-spinner__ring--inner {
+  inset: 30%;
+  border-style: dashed;
+  animation: spin 1.6s linear infinite;
+}
+
+.loading-spinner__core {
+  position: absolute;
+  inset: 38%;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
+  box-shadow: 0 0 24px rgba(201, 164, 106, 0.25);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.loading-spinner__brand {
+  margin: 0;
+  font-family: 'Rubik', sans-serif;
+  font-size: clamp(1.1rem, 4vw, 1.45rem);
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.loading-spinner__caption {
+  margin: 0;
+  color: rgba(244, 240, 234, 0.62);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin-reverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
