@@ -1,40 +1,14 @@
 import { getAnalytics, isSupported, type Analytics } from 'firebase/analytics'
 import { initializeApp, type FirebaseApp } from 'firebase/app'
 
-function envValue(value: string | undefined, fallback: string): string {
-  if (!value || value.startsWith('YOUR_')) {
-    return fallback
-  }
-
-  return value
-}
-
 const firebaseConfig = {
-  apiKey: envValue(
-    import.meta.env.VITE_FIREBASE_API_KEY,
-    'AIzaSyCWglc9BxRhj9zSlFFzkNi7c8PF2-QzPWM',
-  ),
-  authDomain: envValue(
-    import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-    'skyangels-dde16.firebaseapp.com',
-  ),
-  projectId: envValue(import.meta.env.VITE_FIREBASE_PROJECT_ID, 'skyangels-dde16'),
-  storageBucket: envValue(
-    import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-    'skyangels-dde16.firebasestorage.app',
-  ),
-  messagingSenderId: envValue(
-    import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-    '991469626813',
-  ),
-  appId: envValue(
-    import.meta.env.VITE_FIREBASE_APP_ID,
-    '1:991469626813:web:5765c8025a55063bb0ded4',
-  ),
-  measurementId: envValue(
-    import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
-    'G-5QY2J0WMEW',
-  ),
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY ?? '',
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN ?? '',
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID ?? '',
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET ?? '',
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID ?? '',
+  appId: import.meta.env.VITE_FIREBASE_APP_ID ?? '',
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID ?? '',
 }
 
 export function isFirebaseConfigured(): boolean {
