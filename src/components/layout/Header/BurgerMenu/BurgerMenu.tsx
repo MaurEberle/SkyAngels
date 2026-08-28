@@ -1,8 +1,9 @@
 import { useState } from 'react'
-import { Menu } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import {
   Sheet,
+  SheetClose,
   SheetContent,
   SheetHeader,
   SheetTitle,
@@ -30,7 +31,17 @@ export function BurgerMenu({ items }: BurgerMenuProps) {
           <Menu />
         </Button>
       </SheetTrigger>
-      <SheetContent side="right" className="w-[min(100%,20rem)]">
+      <SheetContent
+        side="right"
+        showCloseButton={false}
+        className="burger-menu__sheet w-[min(100%,20rem)]"
+      >
+        <SheetClose className="burger-menu__close">
+          <span className="burger-menu__close-label">Schließen</span>
+          <span className="burger-menu__close-icon" aria-hidden="true">
+            <X strokeWidth={1.75} />
+          </span>
+        </SheetClose>
         <SheetHeader>
           <SheetTitle className="burger-menu__brand">{company.name}</SheetTitle>
         </SheetHeader>

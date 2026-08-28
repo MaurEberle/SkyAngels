@@ -2,11 +2,80 @@
   color: inherit;
 }
 
+.burger-menu__sheet {
+  background: #11141b;
+  color: #f7f3ec;
+  border-left-color: rgba(255, 255, 255, 0.08);
+}
+
+.burger-menu__sheet [data-slot='sheet-header'] {
+  padding-right: 7.5rem;
+}
+
+.burger-menu__close {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.burger-menu__close:hover .burger-menu__close-icon,
+.burger-menu__close:focus-visible .burger-menu__close-icon {
+  background: var(--sky-gold);
+  color: #161820;
+  transform: scale(1.05);
+}
+
+.burger-menu__close:focus-visible {
+  outline: none;
+}
+
+.burger-menu__close:focus-visible .burger-menu__close-icon {
+  outline: 2px solid var(--sky-gold);
+  outline-offset: 2px;
+}
+
+.burger-menu__close-icon {
+  display: grid;
+  place-items: center;
+  width: 2.05rem;
+  height: 2.05rem;
+  border-radius: 999px;
+  border: 1px solid rgba(247, 243, 236, 0.22);
+  background: #f3efe8;
+  color: #161820;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.burger-menu__close-icon svg {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.burger-menu__close-label {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sky-gold);
+}
+
 .burger-menu__panel {
   display: flex;
   flex-direction: column;
   gap: 1.75rem;
-  padding-top: 1rem;
+  padding: 0 1rem 1.5rem;
 }
 
 .burger-menu__brand {
@@ -15,6 +84,7 @@
   font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
+  color: #f7f3ec;
 }
 
 .burger-menu__list {
@@ -26,12 +96,14 @@
 .burger-menu__link {
   display: block;
   padding: 0.85rem 0.15rem;
-  border-bottom: 1px solid var(--border);
-  color: inherit;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #f7f3ec;
   font-size: 1.15rem;
   font-weight: 500;
   text-decoration: none;
-  transition: color 0.2s ease, padding-left 0.2s ease;
+  transition:
+    color 0.2s ease,
+    padding-left 0.2s ease;
 }
 
 .burger-menu__link:hover,
