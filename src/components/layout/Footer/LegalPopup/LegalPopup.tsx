@@ -33,10 +33,10 @@ export function LegalPopup({ triggerLabel, title, intro, sections }: LegalPopupP
       </DialogTrigger>
       <DialogContent showCloseButton={false} className="legal-popup-content">
         <DialogClose className="legal-popup__close">
+          <span className="legal-popup__close-label">Schließen</span>
           <span className="legal-popup__close-icon" aria-hidden="true">
             <X strokeWidth={1.75} />
           </span>
-          <span className="legal-popup__close-label">Schließen</span>
         </DialogClose>
         <DialogHeader>
           <DialogTitle>{title}</DialogTitle>
