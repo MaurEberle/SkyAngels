@@ -12,7 +12,6 @@ export function Hero() {
     <section className="hero" id="start">
       <VideoBackground clips={heroVideos} onIndexChange={setIndex} />
       <SloganOverlay slogan={clip.slogan} sloganKey={clip.videoUrl} />
-      <span className="hero__scroll">Scroll</span>
     </section>
   )
 }
