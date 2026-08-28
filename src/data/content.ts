@@ -40,9 +40,10 @@ export const dualWorlds = {
       id: 'action',
       kicker: 'FPV Action',
       title: 'Action',
-      text: 'Sport. Autos. Bühne. Werbung. Nah, schnell, im Flow.',
-      cta: 'Action sehen',
-      filter: 'action' as const,
+      lead: 'Nah. Schnell. Im Flow.',
+      text: 'FPV Action sitzt mitten im Take — nicht darüber. Motorsport, Sport, Bühne, Werbung: wir fliegen die Linie, die keine Kamerafahrt legt. Verfolgung über Asphalt, Reveal durchs Feld, Nähe zu Maschine und Körper. Tempo, das man sieht. Shots, die man nicht nachstellt.',
+      uses: ['Motorsport', 'Sport', 'Events', 'Werbung'],
+      arrow: 'left' as const,
       imageUrl:
         'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1600&q=80',
       imageAlt: 'Action-Motorrad auf Asphalt, Platzhalter bis eigenes Footage liegt',
@@ -51,9 +52,10 @@ export const dualWorlds = {
       id: 'cinema',
       kicker: 'FPV Cinema & DJI',
       title: 'Cinema',
-      text: 'Priele durch Räume. Weite über dem Ort. Hochzeit, Location, Film.',
-      cta: 'Cinema sehen',
-      filter: 'cinema' as const,
+      lead: 'Flüssig. Weit. Klar.',
+      text: 'Cinema spricht leise und groß. FPV-Priele gleiten durch Häuser, Säle, Locations — wie eine Kamerafahrt, die fliegen kann. DJI hält den ruhigen Frame: Hochzeit, Landschaft, der erste Blick auf den Ort. Beides in einem Film. Der Moment bleibt der Moment.',
+      uses: ['Hochzeit', 'Location', 'Imagefilm', 'Landschaft'],
+      arrow: 'right' as const,
       imageUrl:
         'https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80',
       imageAlt: 'Weite Landschaft im Gegenlicht, Platzhalter bis eigenes Footage liegt',
@@ -93,7 +95,7 @@ export const infoCards = [
     title: 'FPV',
     teaser: 'Action-Takes und Cinema-Priele. Dieselbe Brille.',
     details:
-      'Nah am Asphalt, durch die Halle, entlang der Linie — schnell oder weich. FPV holt Shots, die keine Gimbal-Drohne fliegt.',
+      'Eine Brille, zwei Tempi. Action nah am Asphalt, Cinema durch den Raum. Was kein Gimbal fliegt, holen wir mit FPV. Indoor oder Outdoor, schnell oder weich. Shots, die man nicht nachstellt.',
     imageUrl:
       'https://images.pexels.com/photos/14828474/pexels-photo-14828474.jpeg?auto=compress&cs=tinysrgb&w=1600',
     imageTone: 'default' as const,
@@ -104,7 +106,7 @@ export const infoCards = [
     title: 'DJI',
     teaser: 'Der ruhige, weite Frame.',
     details:
-      'Hochzeit, Location, Landschaft. Stabil, diskret, geplant. Der Moment bleibt der Moment — wir holen nur den Blick dazu.',
+      'Der ruhige, weite Frame. Hochzeit, Location, Landschaft — stabil, diskret, geplant. DJI trägt den Tag, ohne ihn zu stören. Kein Spektakel. Nur der Blick dazu.',
     imageUrl:
       'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80',
     imageTone: 'bright' as const,
@@ -115,7 +117,7 @@ export const infoCards = [
     title: 'Film',
     teaser: 'Nicht nur fliegen. Einen Film abliefern.',
     details:
-      'Briefing, Luftraum, Dreh, Schnitt, Color. Kein Rohmaterial-Rätsel — ein Clip, den man zeigen will.',
+      'Briefing, Dreh, Schnitt, Color — ein Clip, den man zeigen will. Action bleibt Action, Cinema bleibt ruhig. Rohmaterial auf Wunsch. Kein Puzzle, ein Film.',
     imageUrl:
       'https://images.pexels.com/photos/257904/pexels-photo-257904.jpeg?auto=compress&cs=tinysrgb&w=1600',
     imageTone: 'default' as const,

@@ -1,11 +1,15 @@
 .dual-worlds {
-  padding: var(--section-pad-y) 0;
+  padding: calc(var(--section-pad-y) + 0.75rem) 0 calc(var(--section-pad-y) + 1.25rem);
   color: #f4f1ea;
 }
 
+.dual-worlds__shell {
+  width: min(100% - 1.5rem, 80rem);
+}
+
 .dual-worlds__intro {
-  max-width: 36rem;
-  margin-bottom: 2rem;
+  max-width: 38rem;
+  margin-bottom: 2.4rem;
 }
 
 .dual-worlds__kicker {
@@ -19,7 +23,7 @@
 .dual-worlds__title {
   margin: 0 0 0.75rem;
   font-family: 'Rubik', sans-serif;
-  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-size: clamp(1.9rem, 5vw, 2.85rem);
   font-weight: 600;
 }
 
@@ -29,57 +33,85 @@
   line-height: 1.65;
 }
 
-.dual-worlds__grid {
+.dual-worlds__stack {
   display: grid;
-  gap: 1rem;
+  gap: 1.6rem;
 }
 
 .dual-worlds__panel {
   position: relative;
-  display: block;
-  min-height: 22rem;
+  display: grid;
+  min-height: 28rem;
   overflow: hidden;
-  border-radius: 1.15rem;
-  color: inherit;
+  border-radius: 1.25rem;
+  background: #11141b;
   isolation: isolate;
-}
-
-.dual-worlds__panel img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transform: scale(1.04);
-  transition: transform 0.6s ease;
 }
 
 .dual-worlds__panel::after {
   content: '';
   position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(7, 9, 13, 0.15) 0%,
-    rgba(7, 9, 13, 0.42) 45%,
-    rgba(7, 9, 13, 0.88) 100%
-  );
+  inset: auto 0 0;
+  z-index: 1;
+  height: 58%;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent, rgba(7, 9, 13, 0.72));
 }
 
-.dual-worlds__panel:hover img {
+.dual-worlds__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.dual-worlds__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: scale(1.04);
+  transition: transform 0.7s ease;
+}
+
+.dual-worlds__panel:hover .dual-worlds__media img {
   transform: scale(1.08);
+}
+
+.dual-worlds__graphic {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  color: rgba(7, 9, 13, 0.84);
+}
+
+.dual-worlds__graphic--left {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 78%;
+}
+
+.dual-worlds__graphic--right {
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 78%;
+}
+
+.dual-worlds__graphic svg {
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 .dual-worlds__copy {
   position: relative;
-  z-index: 1;
+  z-index: 3;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  gap: 0.55rem;
-  height: 100%;
-  min-height: 22rem;
-  padding: 1.6rem 1.45rem;
+  gap: 0.7rem;
+  padding: 1.7rem 1.4rem 1.85rem;
 }
 
 .dual-worlds__panel-kicker {
@@ -92,29 +124,78 @@
 .dual-worlds__panel-title {
   margin: 0;
   font-family: 'Rubik', sans-serif;
-  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 600;
+}
+
+.dual-worlds__panel-lead {
+  margin: 0;
+  color: #f7f3ec;
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
 }
 
 .dual-worlds__panel-text {
   margin: 0;
-  max-width: 28ch;
+  max-width: 46ch;
   color: rgba(247, 243, 236, 0.86);
-  line-height: 1.55;
+  line-height: 1.65;
+}
+
+.dual-worlds__uses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.7rem;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dual-worlds__uses li {
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sky-gold);
 }
 
 @media (min-width: 768px) {
+  .dual-worlds__shell {
+    width: min(100% - 3rem, 80rem);
+  }
+
   .dual-worlds__intro {
-    margin-bottom: 2.6rem;
+    margin-bottom: 3.2rem;
   }
 
-  .dual-worlds__grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 1.25rem;
+  .dual-worlds__stack {
+    gap: 2.2rem;
   }
 
-  .dual-worlds__panel,
+  .dual-worlds__panel {
+    grid-template-columns: 1.05fr 0.95fr;
+    min-height: 38rem;
+  }
+
+  .dual-worlds__panel::after {
+    display: none;
+  }
+
+  .dual-worlds__panel.is-flipped {
+    grid-template-columns: 0.95fr 1.05fr;
+  }
+
+  .dual-worlds__panel.is-flipped .dual-worlds__copy {
+    grid-column: 2;
+  }
+
+  .dual-worlds__graphic--left,
+  .dual-worlds__graphic--right {
+    width: 62%;
+  }
+
   .dual-worlds__copy {
-    min-height: 28rem;
+    justify-content: center;
+    padding: 3.2rem 2.6rem;
   }
 }

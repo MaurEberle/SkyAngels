@@ -1,6 +1,6 @@
 .info-card {
   position: relative;
-  min-height: 20rem;
+  min-height: 23.5rem;
   overflow: hidden;
   isolation: isolate;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -20,7 +20,7 @@
 .info-card__faces {
   position: relative;
   height: 100%;
-  min-height: 20rem;
+  min-height: 23.5rem;
 }
 
 .info-card__face {
@@ -84,6 +84,13 @@
 .info-card__face--back {
   background: linear-gradient(180deg, rgba(201, 164, 106, 0.16), rgba(18, 21, 28, 0.92));
   transform: translateX(100%);
+  gap: 0.65rem;
+}
+
+.info-card__face--back .info-card__text {
+  max-width: 42ch;
+  font-size: 0.9rem;
+  line-height: 1.62;
 }
 
 .info-card.is-open .info-card__face--front {
