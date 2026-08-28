@@ -14,9 +14,10 @@ import './BurgerMenu.scss'
 
 type BurgerMenuProps = {
   items: readonly NavItem[]
+  cta?: { href: string; label: string }
 }
 
-export function BurgerMenu({ items }: BurgerMenuProps) {
+export function BurgerMenu({ items, cta }: BurgerMenuProps) {
   const [open, setOpen] = useState(false)
 
   return (
@@ -57,6 +58,15 @@ export function BurgerMenu({ items }: BurgerMenuProps) {
                 {item.label}
               </a>
             ))}
+            {cta ? (
+              <a
+                href={cta.href}
+                className="burger-menu__cta"
+                onClick={() => setOpen(false)}
+              >
+                {cta.label}
+              </a>
+            ) : null}
           </div>
         </nav>
       </SheetContent>

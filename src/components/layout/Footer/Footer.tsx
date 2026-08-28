@@ -58,7 +58,7 @@ export function Footer() {
               sections={dsgvoContent.sections}
             />
           </div>
-          <p>Platzhalter für rechtliche Angaben · © {new Date().getFullYear()} {company.name}</p>
+          <p>© {new Date().getFullYear()} {company.name}</p>
         </div>
       </div>
     </footer>

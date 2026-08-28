@@ -111,3 +111,19 @@
   color: var(--sky-gold);
   padding-left: 0.35rem;
 }
+
+.burger-menu__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.8rem;
+  height: 2.6rem;
+  border-radius: 999px;
+  background: var(--sky-gold);
+  color: #161820;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  text-transform: uppercase;
+}

@@ -5,15 +5,15 @@ export const agbContent = {
   sections: [
     {
       heading: '1. Geltungsbereich',
-      body: 'Diese Allgemeinen Geschäftsbedingungen gelten für alle Verträge zwischen der Sky Angels GmbH (nachfolgend „Anbieter“) und Kundinnen und Kunden über Flugerlebnisse, Charter, Transfers und verwandte Dienstleistungen. Abweichende Bedingungen des Kunden werden nicht Vertragsbestandteil, sofern der Anbieter ihnen nicht ausdrücklich schriftlich zustimmt.',
+      body: 'Diese Allgemeinen Geschäftsbedingungen gelten für alle Verträge zwischen der Sky Angels GmbH (nachfolgend „Anbieter“) und Kundinnen und Kunden über Drohnenaufnahmen, FPV-Action, FPV-Cinema, DJI-Luftbilder und die zugehörige Videoproduktion. Abweichende Bedingungen des Kunden werden nicht Vertragsbestandteil, sofern der Anbieter ihnen nicht ausdrücklich schriftlich zustimmt.',
     },
     {
       heading: '2. Vertragsschluss',
-      body: 'Anfragen über das Kontaktformular sind unverbindlich. Ein Vertrag kommt erst durch ausdrückliche Bestätigung des Anbieters (z. B. per E-Mail) zustande. Angaben zu Verfügbarkeit, Route, Zeitraum und Preis sind bis zur Bestätigung unverbindlich.',
+      body: 'Anfragen über das Kontaktformular sind unverbindlich. Ein Vertrag kommt erst durch ausdrückliche Bestätigung des Anbieters (z. B. per E-Mail) zustande. Angaben zu Verfügbarkeit, Drehort, Zeitraum und Preis sind bis zur Bestätigung unverbindlich.',
     },
     {
       heading: '3. Leistungen',
-      body: 'Der Umfang der Leistung ergibt sich aus der jeweiligen Buchungsbestätigung. Wetter, Luftverkehr, behördliche Auflagen und technische Sicherheit können Änderungen, Verschiebungen oder Absagen erforderlich machen. In solchen Fällen bemüht sich der Anbieter um einen Ersatztermin oder eine angemessene Alternative.',
+      body: 'Der Umfang der Leistung ergibt sich aus der jeweiligen Buchungsbestätigung. Wetter, Luftraum, behördliche Auflagen und technische Sicherheit können Änderungen, Verschiebungen oder Absagen erforderlich machen. In solchen Fällen bemüht sich der Anbieter um einen Ersatztermin oder eine angemessene Alternative.',
     },
     {
       heading: '4. Preise und Zahlung',
@@ -45,7 +45,7 @@ export const dsgvoContent = {
     },
     {
       heading: '2. Daten, die wir verarbeiten',
-      body: 'Über das Kontaktformular erheben wir E-Mail-Adresse, Telefonnummer, Ort, gewünschten Zeitraum sowie die ausgewählte Dienstleistung. Diese Angaben sind erforderlich, um deine Anfrage zu beantworten und ein Angebot vorzubereiten.',
+      body: 'Über das Kontaktformular erheben wir E-Mail-Adresse, Telefonnummer, Ort, gewünschten Zeitraum, die ausgewählte Leistung sowie optional eine Nachricht. Diese Angaben sind erforderlich, um deine Anfrage zu beantworten und ein Angebot für den Dreh vorzubereiten.',
     },
     {
       heading: '3. Zwecke und Rechtsgrundlagen',

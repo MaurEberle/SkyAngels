@@ -7,6 +7,7 @@ export type ContactPayload = {
   dateFrom: string
   dateTo: string
   service: string
+  message?: string
 }
 
 const functionsUrl = import.meta.env.VITE_FIREBASE_FUNCTIONS_URL ?? ''

@@ -48,7 +48,10 @@ exports.sendContactEmail = onRequest({ cors: true, region: 'europe-west1' }, asy
       `Ort: ${payload.location}`,
       `Zeitraum: ${payload.dateFrom} – ${payload.dateTo}`,
       `Leistung: ${payload.service}`,
-    ].join('\n'),
+      payload.message ? `Nachricht: ${payload.message}` : null,
+    ]
+      .filter(Boolean)
+      .join('\n'),
   })
 
   res.status(200).json({ ok: true })

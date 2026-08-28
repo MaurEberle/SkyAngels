@@ -13,12 +13,11 @@
 }
 
 .info-stage {
-  background: linear-gradient(
-    180deg in oklab,
-    var(--sky-wash-ink) 0%,
-    var(--sky-wash-paper) 70%,
-    var(--sky-wash-paper) 100%
-  );
+  background: var(--sky-wash-ink);
+}
+
+.story-stage {
+  background: var(--sky-wash-paper);
 }
 
 .sky-app.is-ready {

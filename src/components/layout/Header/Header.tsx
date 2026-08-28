@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { BurgerMenu } from '@/components/layout/Header/BurgerMenu/BurgerMenu'
-import { company, navItems } from '@/data/content'
+import { company, headerCta, navItems } from '@/data/content'
 import './Header.scss'
 
 export function Header() {
@@ -28,9 +28,12 @@ export function Header() {
               {item.label}
             </a>
           ))}
+          <a className="site-header__cta" href={headerCta.href}>
+            {headerCta.label}
+          </a>
         </nav>
         <div className="site-header__burger">
-          <BurgerMenu items={navItems} />
+          <BurgerMenu items={navItems} cta={headerCta} />
         </div>
       </div>
     </header>

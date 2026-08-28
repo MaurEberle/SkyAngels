@@ -24,7 +24,8 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select'
-import { services } from '@/data/content'
+import { Textarea } from '@/components/ui/textarea'
+import { contactCopy, services } from '@/data/content'
 import { sendContactMessage } from '@/lib/contact'
 import './ContactForm.scss'
 
@@ -36,6 +37,7 @@ export function ContactForm() {
       phone: '',
       location: '',
       service: '',
+      message: '',
     },
   })
 
@@ -48,14 +50,15 @@ export function ContactForm() {
         service: values.service,
         dateFrom: format(values.dateFrom, 'yyyy-MM-dd'),
         dateTo: format(values.dateTo, 'yyyy-MM-dd'),
+        message: values.message?.trim() || undefined,
       })
-      toast.success('Anfrage gesendet', {
-        description: 'Wir melden uns mit einem Vorschlag für deinen Zeitraum.',
+      toast.success(contactCopy.toastOkTitle, {
+        description: contactCopy.toastOkBody,
       })
       form.reset()
     } catch {
-      toast.error('Senden fehlgeschlagen', {
-        description: 'Bitte versuche es später erneut oder schreib uns direkt.',
+      toast.error(contactCopy.toastErrorTitle, {
+        description: contactCopy.toastErrorBody,
       })
     }
   }
@@ -97,7 +100,11 @@ export function ContactForm() {
               <FormItem className="contact-form__field">
                 <FormLabel>Ort</FormLabel>
                 <FormControl>
-                  <Input autoComplete="address-level2" placeholder="Stadt oder Treffpunkt" {...field} />
+                  <Input
+                    autoComplete="address-level2"
+                    placeholder={contactCopy.locationPlaceholder}
+                    {...field}
+                  />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -108,7 +115,7 @@ export function ContactForm() {
             name="service"
             render={({ field }) => (
               <FormItem className="contact-form__field">
-                <FormLabel>Gewünschte Leistung</FormLabel>
+                <FormLabel>{contactCopy.serviceLabel}</FormLabel>
                 <Select onValueChange={field.onChange} value={field.value}>
                   <FormControl>
                     <SelectTrigger className="w-full">
@@ -155,6 +162,25 @@ export function ContactForm() {
               )}
             />
           </div>
+          <div className="contact-form__span">
+            <FormField
+              control={form.control}
+              name="message"
+              render={({ field }) => (
+                <FormItem className="contact-form__field">
+                  <FormLabel>{contactCopy.messageLabel}</FormLabel>
+                  <FormControl>
+                    <Textarea
+                      rows={4}
+                      placeholder={contactCopy.messagePlaceholder}
+                      {...field}
+                    />
+                  </FormControl>
+                  <FormMessage />
+                </FormItem>
+              )}
+            />
+          </div>
         </div>
         <Button
           type="submit"
@@ -162,7 +188,7 @@ export function ContactForm() {
           className="contact-form__submit"
           disabled={form.formState.isSubmitting}
         >
-          {form.formState.isSubmitting ? 'Wird gesendet …' : 'Anfrage senden'}
+          {form.formState.isSubmitting ? contactCopy.submitting : contactCopy.submit}
         </Button>
       </form>
     </Form>

@@ -1,7 +1,7 @@
 export const company = {
   name: 'Sky Angels',
   legalName: 'Sky Angels GmbH',
-  tagline: 'Premium Flugerlebnisse',
+  tagline: 'Zwei Welten. Ein Himmel.',
   email: 'kontakt@skyangels.example',
   phone: '+49 (0) 30 0000 0000',
   address: {
@@ -15,73 +15,268 @@ export const company = {
   managingDirector: 'Max Mustermann',
 }
 
+export const loaderCaption = 'Bereite den Shot vor'
+
 export const navItems = [
   { href: '#start', label: 'Start' },
-  { href: '#info', label: 'Über uns' },
-  { href: '#leistungen', label: 'Leistungen' },
+  { href: '#welten', label: 'Welten' },
+  // { href: '#arbeiten', label: 'Arbeiten' },
   { href: '#kontakt', label: 'Kontakt' },
 ] as const
 
 export type NavItem = (typeof navItems)[number]
 
+export const headerCta = {
+  href: '#kontakt',
+  label: 'Anfragen',
+} as const
+
+export const dualWorlds = {
+  kicker: 'Zwei Welten',
+  title: 'Action oder Cinema.',
+  lead: 'Dieselbe Crew. Zwei Sprachen in der Luft.',
+  panels: [
+    {
+      id: 'action',
+      kicker: 'FPV Action',
+      title: 'Action',
+      text: 'Sport. Autos. Bühne. Werbung. Nah, schnell, im Flow.',
+      cta: 'Action sehen',
+      filter: 'action' as const,
+      imageUrl:
+        'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1600&q=80',
+      imageAlt: 'Action-Motorrad auf Asphalt, Platzhalter bis eigenes Footage liegt',
+    },
+    {
+      id: 'cinema',
+      kicker: 'FPV Cinema & DJI',
+      title: 'Cinema',
+      text: 'Priele durch Räume. Weite über dem Ort. Hochzeit, Location, Film.',
+      cta: 'Cinema sehen',
+      filter: 'cinema' as const,
+      imageUrl:
+        'https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80',
+      imageAlt: 'Weite Landschaft im Gegenlicht, Platzhalter bis eigenes Footage liegt',
+    },
+  ],
+} as const
+
+export const showreelCopy = {
+  kicker: 'Arbeiten',
+  title: 'Sehen, bevor ihr bucht.',
+  lead: 'Action, FPV-Cinema, DJI. Echte Flüge, sobald die Rigs landen.',
+  empty: 'Reel folgt — Anfrage geht trotzdem.',
+  emptyCta: 'Projekt anfragen',
+  filters: [
+    { value: 'all', label: 'Alle' },
+    { value: 'action', label: 'Action' },
+    { value: 'cinema', label: 'Cinema' },
+  ],
+} as const
+
+export const craftLabels = {
+  'fpv-action': 'FPV Action',
+  'fpv-cinema': 'FPV Cinema',
+  dji: 'DJI',
+  mix: 'Mix',
+} as const
+
+export const infoCardIntro = {
+  kicker: 'Warum wir',
+  title: 'FPV. DJI. Ein Film.',
+  lead: 'Zwei Tempi in der Luft. Ein Schnitt, der beides trägt.',
+} as const
+
 export const infoCards = [
   {
-    id: 'praezision',
-    title: 'Präzision',
-    teaser: 'Jeder Flug folgt einem klaren Plan.',
+    id: 'fpv',
+    title: 'FPV',
+    teaser: 'Action-Takes und Cinema-Priele. Dieselbe Brille.',
     details:
-      'Von der Route bis zur Minute: Wir koordinieren Crew, Wetterfenster und Logistik so, dass dein Erlebnis ruhig und zuverlässig bleibt. Platzhaltertext für eine detaillierte Leistungsbeschreibung.',
+      'Nah am Asphalt, durch die Halle, entlang der Linie — schnell oder weich. FPV holt Shots, die keine Gimbal-Drohne fliegt.',
+    imageUrl:
+      'https://images.pexels.com/photos/14828474/pexels-photo-14828474.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    imageTone: 'default' as const,
+    imagePosition: '72% 82%',
   },
   {
-    id: 'freiheit',
-    title: 'Freiheit',
-    teaser: 'Der Horizont ist nur der Anfang.',
+    id: 'dji',
+    title: 'DJI',
+    teaser: 'Der ruhige, weite Frame.',
     details:
-      'Ob Panorama, Transfer oder Event: Wir öffnen den Luftraum für Momente, die am Boden nicht möglich sind. Platzhaltertext für individuelle Charter-Optionen und flexible Zeitfenster.',
+      'Hochzeit, Location, Landschaft. Stabil, diskret, geplant. Der Moment bleibt der Moment — wir holen nur den Blick dazu.',
+    imageUrl:
+      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80',
+    imageTone: 'bright' as const,
+    imagePosition: 'center 32%',
   },
   {
-    id: 'exzellenz',
-    title: 'Exzellenz',
-    teaser: 'Details, die man spürt.',
+    id: 'film',
+    title: 'Film',
+    teaser: 'Nicht nur fliegen. Einen Film abliefern.',
     details:
-      'Diskrete Betreuung, durchdachte Abläufe und ein Team, das den Unterschied macht. Platzhaltertext für Serviceversprechen, Sicherheit und die Qualität hinter Sky Angels.',
+      'Briefing, Luftraum, Dreh, Schnitt, Color. Kein Rohmaterial-Rätsel — ein Clip, den man zeigen will.',
+    imageUrl:
+      'https://images.pexels.com/photos/257904/pexels-photo-257904.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    imageTone: 'default' as const,
+    imagePosition: 'center 45%',
   },
 ] as const
 
-export const infoBanners = [
+export const useCaseIntro = {
+  kicker: 'Anlässe',
+  title: 'Wofür wir fliegen.',
+} as const
+
+export const useCases = [
   {
-    id: 'erlebnis',
-    title: 'Das Erlebnis in der Luft',
-    text: 'Steige auf, atme durch und sieh die Stadt in einem neuen Maßstab. Platzhaltertext für das Kernversprechen des Flugerlebnisses.',
-    imageUrl:
-      'https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?auto=format&fit=crop&w=1600&q=80',
-    imageAlt: 'Platzhalterbild: Blick über Wolken aus dem Flugzeug',
-    arrow: 'left' as const,
+    id: 'motorsport',
+    track: 'action' as const,
+    title: 'Motorsport',
+    text: 'Mitfliegen, nicht nur überholen.',
   },
   {
-    id: 'crew',
-    title: 'Crew, der du vertrauen kannst',
-    text: 'Erfahrene Pilotinnen und Piloten, klare Kommunikation, ruhige Abläufe. Platzhaltertext für Team, Sicherheit und Betreuung am Boden und in der Luft.',
-    imageUrl:
-      'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&q=80',
-    imageAlt: 'Platzhalterbild: Flugzeugflügel über der Landschaft',
-    arrow: 'right' as const,
+    id: 'sport',
+    track: 'action' as const,
+    title: 'Sport & Action',
+    text: 'Tempo, Nähe, der eine Take.',
   },
   {
-    id: 'anlaesse',
-    title: 'Für Anlässe, die zählen',
-    text: 'Anträge, Firmen-Events, Transfers, Luftaufnahmen. Platzhaltertext für Anlässe, Pakete und die Möglichkeit, den Flug vollständig zu personalisieren.',
-    imageUrl:
-      'https://images.pexels.com/photos/912110/pexels-photo-912110.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    imageAlt: 'Platzhalterbild: Sonnenuntergang am Himmel',
-    arrow: 'left' as const,
+    id: 'events',
+    track: 'action' as const,
+    title: 'Events',
+    text: 'Aftermovie, der sich anfühlt wie der Abend.',
+  },
+  {
+    id: 'wedding',
+    track: 'cinema' as const,
+    title: 'Hochzeit',
+    text: 'Der Ort, der Ja-Moment, der weite Blick.',
+  },
+  {
+    id: 'location',
+    track: 'cinema' as const,
+    title: 'Location',
+    text: 'Durchs Haus, über den Ort.',
+  },
+  {
+    id: 'commercial',
+    track: 'cinema' as const,
+    title: 'Werbung',
+    text: 'Ein Shot, den man nicht nachstellt.',
   },
 ] as const
+
+export const processIntro = {
+  kicker: 'Ablauf',
+  title: 'Vom Briefing bis zum Export.',
+} as const
+
+export const processSteps = [
+  {
+    id: 'anfrage',
+    title: 'Anfrage',
+    text: 'Ort, Datum, Action oder Cinema, grober Look.',
+  },
+  {
+    id: 'planung',
+    title: 'Planung',
+    text: 'Luftraum, Wetterfenster, Shotlist. Genehmigungen holen wir.',
+  },
+  {
+    id: 'dreh',
+    title: 'Dreh',
+    text: 'FPV Action, FPV Cinema, DJI — oder alles in einem Film.',
+  },
+  {
+    id: 'film',
+    title: 'Film',
+    text: 'Schnitt, Color, Übergabe. Rohmaterial auf Wunsch dazu.',
+  },
+] as const
+
+export const trustItems = [
+  'EU-zertifiziert',
+  'Versichert',
+  'Genehmigungen inkl.',
+  'Deutschlandweit',
+] as const
+
+export const faqIntro = {
+  kicker: 'FAQ',
+  title: 'Kurz und klar.',
+} as const
+
+export const faq = [
+  {
+    id: 'crafts',
+    question: 'FPV Action, FPV Cinema oder DJI?',
+    answer:
+      'FPV Action: nah, schnell, im Event. FPV Cinema: weiche Priele durch Räume, wie eine Kamerafahrt die fliegen kann. DJI: ruhige, stabile Luftbilder — der große Frame. Alles kann in einem Film zusammenlaufen.',
+  },
+  {
+    id: 'range',
+    question: 'Fliegt ihr deutschlandweit?',
+    answer:
+      'Ja. Der Drehort steht im Formular, Anfahrt ist Teil des Angebots.',
+  },
+  {
+    id: 'price',
+    question: 'Was kostet ein Dreh?',
+    answer:
+      'Kein Festpreis von der Stange. Nach Ort, Dauer, Craft und Lieferumfang bekommt ihr ein konkretes Angebot.',
+  },
+  {
+    id: 'weather',
+    question: 'Was ist mit Wetter und Genehmigungen?',
+    answer:
+      'Kein Flug gegen Sicherheit oder Luftraum. Wir prüfen vorab, holen Freigaben und legen bei Wetter einen Ersatztermin.',
+  },
+  {
+    id: 'delivery',
+    question: 'Liefert ihr nur die Flüge oder auch den Film?',
+    answer:
+      'Beides. Standard ist ein geschnittener Clip. Rohmaterial auf Wunsch.',
+  },
+  {
+    id: 'crowds',
+    question: 'Filmt ihr über Gäste und in Städten?',
+    answer:
+      'Nur wo es erlaubt und sinnvoll ist. Über Menschenmengen fliegen wir nicht einfach so. Hochzeit und Event planen wir mit Abstand und klaren Fenstern.',
+  },
+] as const
+
+export const contactCopy = {
+  kicker: 'Kontakt',
+  title: 'Startet euren Shot.',
+  lead: 'Ort, Datum, Action oder Cinema. FPV, DJI oder beides. Wir kommen mit einem Angebot zurück.',
+  serviceLabel: 'Worum geht’s?',
+  locationPlaceholder: 'Stadt oder Location',
+  messageLabel: 'Nachricht (optional)',
+  messagePlaceholder: 'Look, Referenzen, besondere Wünsche …',
+  submit: 'Anfrage senden',
+  submitting: 'Wird gesendet …',
+  toastOkTitle: 'Anfrage gesendet',
+  toastOkBody: 'Wir melden uns mit einem Angebot für euren Dreh.',
+  toastErrorTitle: 'Senden fehlgeschlagen',
+  toastErrorBody: 'Bitte versuche es später erneut oder schreib uns direkt.',
+} as const
+
+export const infoBanners: readonly {
+  id: string
+  title: string
+  text: string
+  imageUrl: string
+  imageAlt: string
+  arrow: 'left' | 'right'
+}[] = []
 
 export const services = [
-  { value: 'panorama', label: 'Panoramaflug (Platzhalter)' },
-  { value: 'charter', label: 'Private Charter (Platzhalter)' },
-  { value: 'event', label: 'Event & Transfer (Platzhalter)' },
-  { value: 'foto', label: 'Luftaufnahmen (Platzhalter)' },
-  { value: 'training', label: 'Schulung & Coaching (Platzhalter)' },
+  { value: 'action', label: 'FPV Action' },
+  { value: 'fpv-cinema', label: 'FPV Cinema' },
+  { value: 'dji', label: 'DJI Cinema' },
+  { value: 'wedding', label: 'Hochzeit' },
+  { value: 'event', label: 'Event & Aftermovie' },
+  { value: 'commercial', label: 'Werbung & Imagefilm' },
+  { value: 'mix', label: 'Mix / noch offen' },
 ] as const

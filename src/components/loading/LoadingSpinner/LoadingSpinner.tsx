@@ -1,4 +1,4 @@
-import { company } from '@/data/content'
+import { company, loaderCaption } from '@/data/content'
 import './LoadingSpinner.scss'
 
 type LoadingSpinnerProps = {
@@ -22,7 +22,7 @@ export function LoadingSpinner({ progress, visible }: LoadingSpinnerProps) {
           <span className="loading-spinner__core">{progress}%</span>
         </div>
         <p className="loading-spinner__brand">{company.name}</p>
-        <p className="loading-spinner__caption">Bereite den Aufstieg vor</p>
+        <p className="loading-spinner__caption">{loaderCaption}</p>
       </div>
     </div>
   )

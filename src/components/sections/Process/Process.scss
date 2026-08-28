@@ -1,0 +1,68 @@
+.process {
+  padding: var(--section-pad-y) 0 2.5rem;
+  color: #161820;
+}
+
+.process__intro {
+  max-width: 34rem;
+  margin-bottom: 1.8rem;
+}
+
+.process__kicker {
+  margin: 0 0 0.65rem;
+  color: #8a6a33;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.process__title {
+  margin: 0;
+  font-family: 'Rubik', sans-serif;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-weight: 600;
+}
+
+.process__list {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.process__step {
+  display: grid;
+  gap: 0.4rem;
+  padding: 1.2rem 1.15rem 1.3rem;
+  border-radius: 1.05rem;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(22, 24, 32, 0.08);
+}
+
+.process__index {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8a6a33;
+}
+
+.process__name {
+  margin: 0;
+  font-family: 'Rubik', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.process__text {
+  margin: 0;
+  color: #4a5160;
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .process__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+}

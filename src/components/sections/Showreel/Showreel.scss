@@ -1,0 +1,151 @@
+.showreel {
+  padding: 0 0 var(--section-pad-y);
+  color: #f4f1ea;
+}
+
+.showreel__intro {
+  max-width: 36rem;
+  margin-bottom: 1.6rem;
+}
+
+.showreel__kicker {
+  margin: 0 0 0.7rem;
+  color: var(--sky-gold);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.showreel__title {
+  margin: 0 0 0.75rem;
+  font-family: 'Rubik', sans-serif;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-weight: 600;
+}
+
+.showreel__lead {
+  margin: 0;
+  color: rgba(247, 243, 236, 0.78);
+  line-height: 1.65;
+}
+
+.showreel__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.4rem;
+}
+
+.showreel__filter {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid rgba(247, 243, 236, 0.18);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.showreel__filter.is-active,
+.showreel__filter:hover,
+.showreel__filter:focus-visible {
+  border-color: var(--sky-gold);
+  color: var(--sky-gold);
+}
+
+.showreel__empty {
+  display: grid;
+  gap: 1rem;
+  padding: 2rem 1.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1.15rem;
+  background: rgba(22, 27, 36, 0.7);
+}
+
+.showreel__empty p {
+  margin: 0;
+  color: rgba(247, 243, 236, 0.82);
+  line-height: 1.6;
+}
+
+.showreel__empty-cta {
+  color: var(--sky-gold);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.showreel__grid {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.showreel__card {
+  position: relative;
+  display: grid;
+  width: 100%;
+  min-height: 14rem;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 1.05rem;
+  background: #161b24;
+  color: #f7f3ec;
+  text-align: left;
+  cursor: pointer;
+}
+
+.showreel__card img {
+  width: 100%;
+  height: 14rem;
+  object-fit: cover;
+  display: block;
+}
+
+.showreel__craft,
+.showreel__card-title {
+  position: absolute;
+  left: 1rem;
+  z-index: 1;
+}
+
+.showreel__craft {
+  top: 1rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sky-gold);
+}
+
+.showreel__card-title {
+  bottom: 1rem;
+  font-family: 'Rubik', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.showreel__dialog {
+  max-width: min(56rem, calc(100% - 2rem));
+  background: #11141b;
+  color: #f7f3ec;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.showreel__player {
+  width: 100%;
+  border-radius: 0.6rem;
+  background: #000;
+}
+
+@media (min-width: 768px) {
+  .showreel__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}

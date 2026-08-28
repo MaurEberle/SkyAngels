@@ -8,6 +8,7 @@ type InfoCardProps = {
   details: string
   imageSrc: string
   imageTone?: 'default' | 'bright'
+  imagePosition?: string
 }
 
 export function InfoCard({
@@ -16,6 +17,7 @@ export function InfoCard({
   details,
   imageSrc,
   imageTone = 'default',
+  imagePosition,
 }: InfoCardProps) {
   const [open, setOpen] = useState(false)
   const isCoarse = useMediaQuery('(hover: none), (pointer: coarse)')
@@ -40,7 +42,11 @@ export function InfoCard({
             className={`info-card__art${imageTone === 'bright' ? ' info-card__art--bright' : ''}`}
             aria-hidden="true"
           >
-            <img src={imageSrc} alt="" />
+            <img
+              src={imageSrc}
+              alt=""
+              style={imagePosition ? { objectPosition: imagePosition } : undefined}
+            />
           </div>
           <span className="info-card__kicker">Kurzinfo</span>
           <h3 className="info-card__title">{title}</h3>

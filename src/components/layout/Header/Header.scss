@@ -68,6 +68,26 @@
   transform: scaleX(1);
 }
 
+.site-header__cta {
+  display: inline-flex;
+  align-items: center;
+  height: 2.15rem;
+  padding: 0 0.95rem;
+  border-radius: 999px;
+  background: var(--sky-gold);
+  color: #161820;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.site-header__cta:hover,
+.site-header__cta:focus-visible {
+  filter: brightness(1.06);
+}
+
 .site-header__burger {
   display: block;
 }

@@ -1,0 +1,120 @@
+.dual-worlds {
+  padding: var(--section-pad-y) 0;
+  color: #f4f1ea;
+}
+
+.dual-worlds__intro {
+  max-width: 36rem;
+  margin-bottom: 2rem;
+}
+
+.dual-worlds__kicker {
+  margin: 0 0 0.7rem;
+  color: var(--sky-gold);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.dual-worlds__title {
+  margin: 0 0 0.75rem;
+  font-family: 'Rubik', sans-serif;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-weight: 600;
+}
+
+.dual-worlds__lead {
+  margin: 0;
+  color: rgba(247, 243, 236, 0.78);
+  line-height: 1.65;
+}
+
+.dual-worlds__grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.dual-worlds__panel {
+  position: relative;
+  display: block;
+  min-height: 22rem;
+  overflow: hidden;
+  border-radius: 1.15rem;
+  color: inherit;
+  isolation: isolate;
+}
+
+.dual-worlds__panel img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.04);
+  transition: transform 0.6s ease;
+}
+
+.dual-worlds__panel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(7, 9, 13, 0.15) 0%,
+    rgba(7, 9, 13, 0.42) 45%,
+    rgba(7, 9, 13, 0.88) 100%
+  );
+}
+
+.dual-worlds__panel:hover img {
+  transform: scale(1.08);
+}
+
+.dual-worlds__copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.55rem;
+  height: 100%;
+  min-height: 22rem;
+  padding: 1.6rem 1.45rem;
+}
+
+.dual-worlds__panel-kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--sky-gold);
+}
+
+.dual-worlds__panel-title {
+  margin: 0;
+  font-family: 'Rubik', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 600;
+}
+
+.dual-worlds__panel-text {
+  margin: 0;
+  max-width: 28ch;
+  color: rgba(247, 243, 236, 0.86);
+  line-height: 1.55;
+}
+
+@media (min-width: 768px) {
+  .dual-worlds__intro {
+    margin-bottom: 2.6rem;
+  }
+
+  .dual-worlds__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .dual-worlds__panel,
+  .dual-worlds__copy {
+    min-height: 28rem;
+  }
+}
