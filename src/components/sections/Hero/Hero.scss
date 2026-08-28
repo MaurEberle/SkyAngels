@@ -3,8 +3,20 @@
   min-height: 100svh;
   min-height: 100vh;
   overflow: hidden;
-  background: #07090d;
+  background: var(--sky-wash-ink);
   color: #fff;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: min(22vh, 11rem);
+  background: linear-gradient(180deg in oklab, transparent, var(--sky-wash-ink));
+  pointer-events: none;
+  z-index: 2;
 }
 
 .hero__scroll {

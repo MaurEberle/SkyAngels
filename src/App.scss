@@ -1,11 +1,24 @@
 .sky-app {
   min-height: 100%;
-  background: #07090d;
+  background: var(--sky-wash-ink);
   opacity: 0;
   transform: translateY(8px);
   transition:
     opacity 0.55s ease,
     transform 0.55s ease;
+}
+
+.sky-app main {
+  background: var(--sky-wash-ink);
+}
+
+.info-stage {
+  background: linear-gradient(
+    180deg in oklab,
+    var(--sky-wash-ink) 0%,
+    var(--sky-wash-paper) 70%,
+    var(--sky-wash-paper) 100%
+  );
 }
 
 .sky-app.is-ready {

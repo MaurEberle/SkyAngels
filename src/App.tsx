@@ -19,8 +19,10 @@ export default function App() {
         <Header />
         <main>
           <Hero />
-          <InfoCards />
-          <InfoBanners />
+          <div className="info-stage">
+            <InfoCards />
+            <InfoBanners />
+          </div>
           <Contact />
         </main>
         <Footer />

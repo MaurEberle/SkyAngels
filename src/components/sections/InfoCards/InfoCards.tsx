@@ -1,6 +1,15 @@
 import { InfoCard } from '@/components/sections/InfoCards/InfoCard/InfoCard'
+import exzellenzArt from '@/assets/info-cards/exzellenz.jpg'
+import freiheitArt from '@/assets/info-cards/freiheit.jpg'
+import praezisionArt from '@/assets/info-cards/praezision.jpg'
 import { infoCards } from '@/data/content'
 import './InfoCards.scss'
+
+const cardArt = {
+  praezision: { src: praezisionArt, tone: 'default' as const },
+  freiheit: { src: freiheitArt, tone: 'bright' as const },
+  exzellenz: { src: exzellenzArt, tone: 'default' as const },
+}
 
 export function InfoCards() {
   return (
@@ -15,14 +24,19 @@ export function InfoCards() {
           </p>
         </div>
         <div className="info-cards__grid">
-          {infoCards.map((card) => (
-            <InfoCard
-              key={card.id}
-              title={card.title}
-              teaser={card.teaser}
-              details={card.details}
-            />
-          ))}
+          {infoCards.map((card) => {
+            const art = cardArt[card.id]
+            return (
+              <InfoCard
+                key={card.id}
+                title={card.title}
+                teaser={card.teaser}
+                details={card.details}
+                imageSrc={art.src}
+                imageTone={art.tone}
+              />
+            )
+          })}
         </div>
       </div>
     </section>

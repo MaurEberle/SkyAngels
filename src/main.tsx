@@ -9,7 +9,10 @@ import '@fontsource/rubik/600.css'
 import '@fontsource/rubik/700.css'
 import './index.css'
 import './styles/global.scss'
+import { initFirebase } from '@/lib/firebase'
 import App from './App.tsx'
+
+initFirebase()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
