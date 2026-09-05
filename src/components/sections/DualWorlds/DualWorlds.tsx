@@ -1,4 +1,6 @@
+import { useEffect, useRef } from 'react'
 import { dualWorlds } from '@/data/content'
+import { useMediaQuery } from '@/hooks/useMediaQuery'
 import './DualWorlds.scss'
 
 function HalfArrow({ side }: { side: 'left' | 'right' }) {
@@ -14,6 +16,63 @@ function HalfArrow({ side }: { side: 'left' | 'right' }) {
     <svg viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true">
       <polygon points="0,0 120,0 80,50 120,100 0,100" fill="currentColor" />
     </svg>
+  )
+}
+
+function PanelMedia({
+  videoUrl,
+  posterUrl,
+  alt,
+}: {
+  videoUrl: string
+  posterUrl: string
+  alt: string
+}) {
+  const videoRef = useRef<HTMLVideoElement>(null)
+  const reduceMotion = useMediaQuery('(prefers-reduced-motion: reduce)')
+
+  useEffect(() => {
+    const video = videoRef.current
+    if (!video || reduceMotion) return
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry) return
+        if (entry.isIntersecting) {
+          video.muted = true
+          void video.play()
+        } else {
+          video.pause()
+        }
+      },
+      { threshold: 0.28 },
+    )
+
+    observer.observe(video)
+    return () => observer.disconnect()
+  }, [reduceMotion, videoUrl])
+
+  if (reduceMotion) {
+    return (
+      <div className="dual-worlds__media">
+        <img src={posterUrl} alt={alt} />
+      </div>
+    )
+  }
+
+  return (
+    <div className="dual-worlds__media">
+      <video
+        ref={videoRef}
+        src={videoUrl}
+        poster={posterUrl}
+        muted
+        playsInline
+        loop
+        preload="metadata"
+        aria-label={alt}
+      />
+    </div>
   )
 }
 
@@ -34,9 +93,11 @@ export function DualWorlds() {
                 key={panel.id}
                 className={`dual-worlds__panel${flipped ? ' is-flipped' : ''}`}
               >
-                <div className="dual-worlds__media">
-                  <img src={panel.imageUrl} alt={panel.imageAlt} />
-                </div>
+                <PanelMedia
+                  videoUrl={panel.videoUrl}
+                  posterUrl={panel.imageUrl}
+                  alt={panel.imageAlt}
+                />
                 <div
                   className={`dual-worlds__graphic dual-worlds__graphic--${panel.arrow}`}
                 >

@@ -12,9 +12,7 @@ export function UseCases() {
         <ul className="use-cases__grid">
           {useCases.map((item) => (
             <li key={item.id} className="use-cases__item">
-              <span className="use-cases__track">
-                {item.track === 'action' ? 'Action' : 'Cinema'}
-              </span>
+              <span className="use-cases__track">{item.trackLabel}</span>
               <h3 className="use-cases__name">{item.title}</h3>
               <p className="use-cases__text">{item.text}</p>
             </li>

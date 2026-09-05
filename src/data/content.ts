@@ -1,7 +1,10 @@
+import antigravityA1 from '@/assets/drones/antigravity-a1.jpg'
+import mavic4Pro from '@/assets/drones/mavic-4-pro.jpg'
+
 export const company = {
   name: 'Sky Angels',
   legalName: 'Sky Angels GmbH',
-  tagline: 'Zwei Welten. Ein Himmel.',
+  tagline: 'Drei Blickwinkel. Ein Himmel.',
   email: 'kontakt@skyangels.example',
   phone: '+49 (0) 30 0000 0000',
   address: {
@@ -32,33 +35,47 @@ export const headerCta = {
 } as const
 
 export const dualWorlds = {
-  kicker: 'Zwei Welten',
-  title: 'Action oder Cinema.',
-  lead: 'Dieselbe Crew. Zwei Sprachen in der Luft.',
+  kicker: 'Drei Crafts',
+  title: 'Nah, ruhig, rundum.',
+  lead: 'Selbstgebautes FPV, DJI plus 3D-Kamera. Ein Dreh darf sämtliche Rigs kombinieren.',
   panels: [
     {
-      id: 'action',
-      kicker: 'FPV Action',
-      title: 'Action',
-      lead: 'Nah. Schnell. Im Flow.',
-      text: 'FPV Action sitzt mitten im Take — nicht darüber. Motorsport, Sport, Bühne, Werbung: wir fliegen die Linie, die keine Kamerafahrt legt. Verfolgung über Asphalt, Reveal durchs Feld, Nähe zu Maschine und Körper. Tempo, das man sieht. Shots, die man nicht nachstellt.',
-      uses: ['Motorsport', 'Sport', 'Events', 'Werbung'],
+      id: 'fpv',
+      kicker: '5-Zoll FPV',
+      title: 'Spezial',
+      lead: 'Sportlich, kunstvoll, messerscharf.',
+      text: 'Eigenbauten für Anlässe, die Tempo und Nähe verlangen. Asphalt, Arena, Open-Air: eine Linie mit Präzision, die sich anfühlt wie Choreografie. Kein Beobachter von oben — Bewegung mitten im Geschehen.',
+      uses: ['Motorsport', 'Sport', 'Events', 'Bühne'],
       arrow: 'left' as const,
+      videoUrl: 'https://www.pexels.com/download/video/18326010/',
       imageUrl:
-        'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1600&q=80',
-      imageAlt: 'Action-Motorrad auf Asphalt, Platzhalter bis eigenes Footage liegt',
+        'https://images.pexels.com/videos/18326010/drone-fpv-fpv-drone-fpv-drone-footage-18326010.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      imageAlt: 'FPV-Verfolgung eines Motocross-Fahrers auf der Strecke',
     },
     {
-      id: 'cinema',
-      kicker: 'FPV Cinema & DJI',
-      title: 'Cinema',
-      lead: 'Flüssig. Weit. Klar.',
-      text: 'Cinema spricht leise und groß. FPV-Priele gleiten durch Häuser, Säle, Locations — wie eine Kamerafahrt, die fliegen kann. DJI hält den ruhigen Frame: Hochzeit, Landschaft, der erste Blick auf den Ort. Beides in einem Film. Der Moment bleibt der Moment.',
+      id: 'dji',
+      kicker: 'Mavic 4 Pro',
+      title: 'Fokus',
+      lead: 'Stabil, klar, ohne Eile.',
+      text: 'Hasselblad trägt Trauung, Gelände und den ersten Eindruck vom Ort. Geplant, diskret, mit Reserve in der Luft. Kein Spektakel — der Moment bleibt unangetastet.',
       uses: ['Hochzeit', 'Location', 'Imagefilm', 'Landschaft'],
       arrow: 'right' as const,
+      videoUrl: 'https://assets.mixkit.co/videos/52444/52444-720.mp4',
+      imageUrl: 'https://assets.mixkit.co/videos/52444/52444-thumb-720-0.jpg',
+      imageAlt: 'Drohnenflug über Berglandschaft und Serpentinen im Morgenlicht',
+    },
+    {
+      id: 'a1',
+      kicker: 'Antigravity A1',
+      title: 'Rundum',
+      lead: 'Ein Flug. Jeder Winkel danach.',
+      text: '8K holt die komplette Sphäre. Nach der Landung wählt ihr Vorderseite, Vogelperspektive oder den seitlichen Schwenk. Die Drohne verschwindet im Stitch — übrig bleibt der Raum. Für Produktionen, die mehr wollen als vorne.',
+      uses: ['360', 'Reveal', 'Immersion', 'Werbung'],
+      arrow: 'left' as const,
+      videoUrl: 'https://www.pexels.com/download/video/36277766/',
       imageUrl:
-        'https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80',
-      imageAlt: 'Weite Landschaft im Gegenlicht, Platzhalter bis eigenes Footage liegt',
+        'https://images.pexels.com/videos/36277766/pexels-photo-36277766.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      imageAlt: '360-Grad Tiny-Planet-Aufnahme urbaner Architektur',
     },
   ],
 } as const
@@ -66,36 +83,36 @@ export const dualWorlds = {
 export const showreelCopy = {
   kicker: 'Arbeiten',
   title: 'Sehen, bevor ihr bucht.',
-  lead: 'Action, FPV-Cinema, DJI. Echte Flüge, sobald die Rigs landen.',
+  lead: 'FPV, DJI, 3D. Echte Flüge, sobald die Geräte landen.',
   empty: 'Reel folgt — Anfrage geht trotzdem.',
   emptyCta: 'Projekt anfragen',
   filters: [
     { value: 'all', label: 'Alle' },
-    { value: 'action', label: 'Action' },
-    { value: 'cinema', label: 'Cinema' },
+    { value: 'action', label: 'FPV' },
+    { value: 'cinema', label: 'Ruhig' },
   ],
 } as const
 
 export const craftLabels = {
-  'fpv-action': 'FPV Action',
-  'fpv-cinema': 'FPV Cinema',
+  'fpv-action': '5-Zoll FPV',
+  'fpv-cinema': '3D',
   dji: 'DJI',
   mix: 'Mix',
 } as const
 
 export const infoCardIntro = {
   kicker: 'Warum wir',
-  title: 'FPV. DJI. Ein Film.',
-  lead: 'Zwei Tempi in der Luft. Ein Schnitt, der beides trägt.',
+  title: 'Jedes Rig eine Stimme.',
+  lead: 'Zusammen tragen sie den Clip.',
 } as const
 
 export const infoCards = [
   {
     id: 'fpv',
     title: 'FPV',
-    teaser: 'Action-Takes und Cinema-Priele. Dieselbe Brille.',
+    teaser: 'Athletik und Feingefühl im Eigenbau.',
     details:
-      'Eine Brille, zwei Tempi. Action nah am Asphalt, Cinema durch den Raum. Was kein Gimbal fliegt, holen wir mit FPV. Indoor oder Outdoor, schnell oder weich. Shots, die man nicht nachstellt.',
+      'Custom-Builds für Momente, in denen Körper und Maschine das Bild füllen. Verfolgung über Asphalt, Flug in die Menge, Schnitt übers Feld. Was fest montierte Kameras nicht schaffen, holen wir mit der Brille.',
     imageUrl:
       'https://images.pexels.com/photos/14828474/pexels-photo-14828474.jpeg?auto=compress&cs=tinysrgb&w=1600',
     imageTone: 'default' as const,
@@ -104,24 +121,22 @@ export const infoCards = [
   {
     id: 'dji',
     title: 'DJI',
-    teaser: 'Der ruhige, weite Frame.',
+    teaser: 'Unaufgeregt gesetzt. Scharf gehalten.',
     details:
-      'Der ruhige, weite Frame. Hochzeit, Location, Landschaft — stabil, diskret, geplant. DJI trägt den Tag, ohne ihn zu stören. Kein Spektakel. Nur der Blick dazu.',
-    imageUrl:
-      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80',
-    imageTone: 'bright' as const,
-    imagePosition: 'center 32%',
+      'Anwesen, Horizont, der Ja-Augenblick: die Mavic 4 Pro hält still, während das Leben läuft. Unauffällig am Himmel, mit Triple-Optik für Porträt und Panorama. Ihr bekommt den weiten Frame, ohne dass jemand stört.',
+    imageUrl: mavic4Pro,
+    imageTone: 'default' as const,
+    imagePosition: 'center 42%',
   },
   {
-    id: 'film',
-    title: 'Film',
-    teaser: 'Nicht nur fliegen. Einen Film abliefern.',
+    id: 'a1',
+    title: '3D',
+    teaser: 'Erst fliegen, dann den Ausschnitt wählen.',
     details:
-      'Briefing, Dreh, Schnitt, Color — ein Clip, den man zeigen will. Action bleibt Action, Cinema bleibt ruhig. Rohmaterial auf Wunsch. Kein Puzzle, ein Film.',
-    imageUrl:
-      'https://images.pexels.com/photos/257904/pexels-photo-257904.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      'Die Antigravity A1 speichert die volle Kugel. Draufsicht, Rückflug, seitliches Vorbeiziehen — später im Schnitt. Für Clips, die sich drehen lassen, ohne neu zu starten.',
+    imageUrl: antigravityA1,
     imageTone: 'default' as const,
-    imagePosition: 'center 45%',
+    imagePosition: 'center 38%',
   },
 ] as const
 
@@ -133,39 +148,45 @@ export const useCaseIntro = {
 export const useCases = [
   {
     id: 'motorsport',
-    track: 'action' as const,
+    track: 'fpv' as const,
+    trackLabel: 'FPV',
     title: 'Motorsport',
     text: 'Mitfliegen, nicht nur überholen.',
   },
   {
     id: 'sport',
-    track: 'action' as const,
-    title: 'Sport & Action',
-    text: 'Tempo, Nähe, der eine Take.',
-  },
-  {
-    id: 'events',
-    track: 'action' as const,
-    title: 'Events',
-    text: 'Aftermovie, der sich anfühlt wie der Abend.',
+    track: 'fpv' as const,
+    trackLabel: 'FPV',
+    title: 'Sport & Events',
+    text: 'Kraft, Timing, der eine Take.',
   },
   {
     id: 'wedding',
-    track: 'cinema' as const,
+    track: 'dji' as const,
+    trackLabel: 'DJI',
     title: 'Hochzeit',
-    text: 'Der Ort, der Ja-Moment, der weite Blick.',
+    text: 'Der Ort, der Ja-Moment, die Stille danach.',
   },
   {
     id: 'location',
-    track: 'cinema' as const,
+    track: 'dji' as const,
+    trackLabel: 'DJI',
     title: 'Location',
-    text: 'Durchs Haus, über den Ort.',
+    text: 'Durchs Haus, über den Park.',
   },
   {
-    id: 'commercial',
-    track: 'cinema' as const,
+    id: 'immersive',
+    track: 'spatial' as const,
+    trackLabel: '3D',
     title: 'Werbung',
-    text: 'Ein Shot, den man nicht nachstellt.',
+    text: 'Kugelblick für Kampagnen, die auffallen sollen.',
+  },
+  {
+    id: 'mix',
+    track: 'mix' as const,
+    trackLabel: 'Mix',
+    title: 'Ganze Produktion',
+    text: 'Alle drei Crafts, eine Geschichte.',
   },
 ] as const
 
@@ -178,7 +199,7 @@ export const processSteps = [
   {
     id: 'anfrage',
     title: 'Anfrage',
-    text: 'Ort, Datum, Action oder Cinema, grober Look.',
+    text: 'Ort, Datum, gewünschtes Rig, grober Look.',
   },
   {
     id: 'planung',
@@ -188,7 +209,7 @@ export const processSteps = [
   {
     id: 'dreh',
     title: 'Dreh',
-    text: 'FPV Action, FPV Cinema, DJI — oder alles in einem Film.',
+    text: 'Fünzoll, Mavic, A1 — oder die Kombination.',
   },
   {
     id: 'film',
@@ -212,9 +233,9 @@ export const faqIntro = {
 export const faq = [
   {
     id: 'crafts',
-    question: 'FPV Action, FPV Cinema oder DJI?',
+    question: '5-Zoll, Mavic, A1 oder Mix?',
     answer:
-      'FPV Action: nah, schnell, im Event. FPV Cinema: weiche Priele durch Räume, wie eine Kamerafahrt die fliegen kann. DJI: ruhige, stabile Luftbilder — der große Frame. Alles kann in einem Film zusammenlaufen.',
+      'Fünzoll-FPV sitzt im Getümmel. Mavic hält den ruhigen Himmel. A1 zeichnet ringsum auf, den Ausschnitt setzt ihr danach. Mix flicht alle drei in einen Clip.',
   },
   {
     id: 'range',
@@ -251,7 +272,7 @@ export const faq = [
 export const contactCopy = {
   kicker: 'Kontakt',
   title: 'Startet euren Shot.',
-  lead: 'Ort, Datum, Action oder Cinema. FPV, DJI oder beides. Wir kommen mit einem Angebot zurück.',
+  lead: 'Ort, Datum, gewünschtes Rig. Fünzoll, Mavic, A1 oder die Kombination. Wir antworten mit einem Angebot.',
   serviceLabel: 'Worum geht’s?',
   locationPlaceholder: 'Stadt oder Location',
   messageLabel: 'Nachricht (optional)',
@@ -274,11 +295,11 @@ export const infoBanners: readonly {
 }[] = []
 
 export const services = [
-  { value: 'action', label: 'FPV Action' },
-  { value: 'fpv-cinema', label: 'FPV Cinema' },
-  { value: 'dji', label: 'DJI Cinema' },
+  { value: 'fpv', label: 'FPV 5-Zoll' },
+  { value: 'dji', label: 'DJI Mavic' },
+  { value: 'a1', label: '3D / 360' },
+  { value: 'mix', label: 'Mix / alle drei' },
   { value: 'wedding', label: 'Hochzeit' },
   { value: 'event', label: 'Event & Aftermovie' },
   { value: 'commercial', label: 'Werbung & Imagefilm' },
-  { value: 'mix', label: 'Mix / noch offen' },
 ] as const

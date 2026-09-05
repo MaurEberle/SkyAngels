@@ -64,7 +64,8 @@
   z-index: 0;
 }
 
-.dual-worlds__media img {
+.dual-worlds__media img,
+.dual-worlds__media video {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -73,8 +74,22 @@
   transition: transform 0.7s ease;
 }
 
-.dual-worlds__panel:hover .dual-worlds__media img {
+.dual-worlds__panel:hover .dual-worlds__media img,
+.dual-worlds__panel:hover .dual-worlds__media video {
   transform: scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dual-worlds__media img,
+  .dual-worlds__media video {
+    transform: none;
+    transition: none;
+  }
+
+  .dual-worlds__panel:hover .dual-worlds__media img,
+  .dual-worlds__panel:hover .dual-worlds__media video {
+    transform: none;
+  }
 }
 
 .dual-worlds__graphic {

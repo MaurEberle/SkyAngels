@@ -5,7 +5,7 @@ export const agbContent = {
   sections: [
     {
       heading: '1. Geltungsbereich',
-      body: 'Diese Allgemeinen Geschäftsbedingungen gelten für alle Verträge zwischen der Sky Angels GmbH (nachfolgend „Anbieter“) und Kundinnen und Kunden über Drohnenaufnahmen, FPV-Action, FPV-Cinema, DJI-Luftbilder und die zugehörige Videoproduktion. Abweichende Bedingungen des Kunden werden nicht Vertragsbestandteil, sofern der Anbieter ihnen nicht ausdrücklich schriftlich zustimmt.',
+      body: 'Diese Allgemeinen Geschäftsbedingungen gelten für alle Verträge zwischen der Sky Angels GmbH (nachfolgend „Anbieter“) und Kundinnen und Kunden über Drohnenaufnahmen mit selbstgebautem FPV, DJI-Luftbildern, 3D-360-Material und der zugehörigen Videoproduktion, einschließlich kombinierter Einsätze. Abweichende Bedingungen des Kunden werden nicht Vertragsbestandteil, sofern der Anbieter ihnen nicht ausdrücklich schriftlich zustimmt.',
     },
     {
       heading: '2. Vertragsschluss',
